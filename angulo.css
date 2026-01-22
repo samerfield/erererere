@@ -1,0 +1,32 @@
+.centro{
+    width: 20px;
+    height: 20px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 50%;
+    left: 50%;
+    top: 50%;
+    position: absolute;
+    transform: translate(-50%,-50%);
+}
+.linea{
+    background-color: rgba(0, 0, 0, 0);
+    position: absolute;
+    border: 1px dashed black;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 0.8vw;
+}
+
+.barra{
+    background-color: rgb(0, 0, 0);
+    position: absolute;
+    text-align: center;
+    
+}
+
+.hipo{
+    height: 100%;
+    font-size: 0.8vw;
+    
+}
+
